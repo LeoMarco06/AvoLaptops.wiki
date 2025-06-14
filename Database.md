@@ -1,17 +1,75 @@
 ## 🔷 Schema Concettuale (Entità-Relazioni)
 
-Entità principali:
+### Entità principali:
 - **Utente**
 - **Laptop**
 - **Prenotazione**
 - **Armadio**
 
-Relazioni:
-- Un utente può fare più prenotazioni
-- Ogni prenotazione riguarda un solo laptop
-- I laptop sono assegnati ad un armadietto
+### Relazioni:
 
-*(Aggiungi qui un'immagine dello schema ER se disponibile)*
+#### laptops
+
+- **Ha una relazione molti-a-uno con `models`:**  
+  → Ogni laptop è associato a un solo modello (`lap_model`), ma un modello può essere associato a più laptop.
+
+- **Ha una relazione molti-a-uno con `lockers`:**  
+  → Ogni laptop è custodito in un solo armadietto (`lap_locker`), ma un armadietto può contenere più laptop.
+
+- **Ha una relazione molti-a-molti con `reservations` (tramite `laptops_reservations`):**  
+  → Un laptop può essere prenotato in più prenotazioni, e una prenotazione può coinvolgere più laptop.
+
+- **Ha una relazione uno-a-molti con `log_maintenance`:**  
+  → Un laptop può avere più registrazioni di manutenzione nel tempo.
+
+---
+
+#### models
+
+- **È collegata a più `laptops`:**  
+  → Un modello descrive le caratteristiche comuni a molti laptop (RAM, memoria, CPU, display).
+
+- **Non ha relazioni dirette con altre entità oltre ai `laptops`.**
+
+---
+
+#### lockers
+
+- **È collegata a più `laptops`:**  
+  → Ogni armadietto può custodire più laptop, ma un laptop si trova solo in uno di essi.
+
+- **Non ha relazioni dirette con altre entità oltre ai `laptops`.**
+
+---
+
+#### reservations
+
+- **Ha una relazione molti-a-molti con `laptops` (tramite `laptops_reservations`):**  
+  → Ogni prenotazione può riguardare più laptop, e ogni laptop può essere incluso in più prenotazioni.
+
+- **Ha una relazione molti-a-uno implicita con l’utente (non mostrata nel tuo schema):**  
+  → Ogni prenotazione è effettuata da un solo utente (`res_user`).
+
+---
+
+#### laptops_reservations (tabella ponte)
+
+- **Serve a rappresentare la relazione molti-a-molti tra `laptops` e `reservations`.**
+
+- **Ogni riga associa un laptop a una prenotazione.**
+
+---
+
+#### log_maintenance
+
+- **Ha una relazione molti-a-uno con `laptops`:**  
+  → Ogni log è riferito a un solo laptop (`log_lap_id`), ma un laptop può avere più log.
+
+- **I log vengono creati automaticamente da un trigger ogni volta che si aggiorna lo stato (`lap_status`) di un laptop.**
+
+
+
+
 
 ## 🧮 Schema Logico
 
