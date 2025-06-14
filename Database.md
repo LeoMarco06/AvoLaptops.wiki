@@ -67,9 +67,7 @@
 
 - **I log vengono creati automaticamente da un trigger ogni volta che si aggiorna lo stato (`lap_status`) di un laptop.**
 
-
-
-
+![schema_er](https://github.com/user-attachments/assets/dd1d6947-3bb0-448c-8ce4-7f6bfd3bc682)
 
 ## 🧮 Schema Logico
 
