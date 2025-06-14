@@ -1,5 +1,3 @@
-# 🏠 Home
-
 ## Benvenuti su AvoLaptops Wiki
 
 **AvoLaptops** è una web app progettata per migliorare il sistema di prenotazione dei laptop nella scuola, sostituendo il metodo cartaceo con una soluzione digitale efficiente, sicura e accessibile.  
