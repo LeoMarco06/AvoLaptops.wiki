@@ -8,10 +8,7 @@
 - [🧩 Requisiti](Requisiti)
   - [⚙️ Funzionali](Requisiti#requisiti-funzionali)
   - [🔒 Non funzionali](Requisiti#requisiti-non-funzionali)
-- [🧑‍💻 Funzionalità utenti](Funzionalita-utenti)
-- [🔐 Autenticazione](Autenticazione)
 - [📊 Statistiche](Statistiche)
-- [🧭 QR Code](QRCode)
 
 ---
 
