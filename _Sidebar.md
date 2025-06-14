@@ -12,8 +12,6 @@
 - [🔐 Autenticazione](Autenticazione)
 - [📊 Statistiche](Statistiche)
 - [🧭 QR Code](QRCode)
-- [🧱 Navbar e layout](Navbar)
-- [🔚 Footer](Footer)
 
 ---
 
