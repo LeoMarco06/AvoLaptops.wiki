@@ -71,11 +71,6 @@
 
 ## 🧮 Schema Logico
 
-**Utenti(id, nome, cognome, email, password, ruolo)**  
-**Laptop(id, marca, modello, stato, armadio_id)**  
-**Armadi(id, nome, posizione)**  
-**Prenotazioni(id, utente_id, laptop_id, data_inizio, data_fine, stato, qr_code)**
-
 ![schema_logico](https://github.com/user-attachments/assets/191596ff-e8bc-4bdb-8bcd-2da75ffa7545)
 
 ## 📖 Dizionario dei dati
